@@ -1,7 +1,7 @@
 <script lang="ts">
 	import '../app.css';
 	import { page } from '$app/state';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	let { children } = $props();
 
@@ -60,7 +60,7 @@
 			<div class="flex items-center justify-between">
 				<!-- Logo -->
 				<a href="/" class="flex items-center gap-2">
-					<enhanced:img src="$lib/assets/logotransparent.png" width="80" alt="Logo" class="h-10 w-10" />
+					<enhanced:img src="#lib/assets/logotransparent.png" width="80" alt="Logo" class="h-10 w-10" />
 					<span class="text-xl font-bold">asandov</span>
 				</a>
 
