@@ -7,7 +7,7 @@
 
 <div class="container mx-auto px-4 py-16 max-w-4xl">
 	<section class="text-center space-y-6">
-		<enhanced:img src="#lib/assets/headshot.jpg" width="384" alt="Alan Sandoval" class="w-48 h-48 rounded-full mx-auto object-cover" />
+		<enhanced:img src="#lib/assets/headshot.jpg" width="768" alt="Alan Sandoval" class="w-48 h-48 rounded-full mx-auto object-cover" />
 		<h1 class="text-5xl font-bold">Alan Sandoval</h1>
 
 		<div class="flex justify-center gap-4 pt-4">
