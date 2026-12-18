@@ -18,6 +18,10 @@ updates:
      npm-dependencies:
        patterns:
          - "*"
+   ignore:
+     # svelte-check and @sveltejs/kit only accept typescript ^7.1.0; 7.0.x fails npm ci
+     - dependency-name: "typescript"
+       versions: ["7.0.x"]
  - package-ecosystem: "github-actions"
    directory: "/"
    schedule:
